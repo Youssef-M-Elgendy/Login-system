@@ -1,0 +1,48 @@
+.bodyColor {
+    color:rgb(2, 31, 69);
+    font-family: "M PLUS Rounded 1c";
+    height: 93.8vmin;
+    background-image: linear-gradient(to bottom, rgb(2, 31, 69), #084485);
+}
+
+.mainColor{
+    background: #fffffff1 ;
+    width: 800px;
+    border: rgba(255, 255, 255, 0.138) 3px solid;
+}
+
+.form-control{
+    background-color: transparent;
+    border: rgb(2, 31, 69) solid 1.75px;
+}
+.form-control:focus{
+    background-color: transparent;
+    border-color:rgb(0, 0, 0); 
+    box-shadow: 0 0 0 .20rem rgba(0, 1, 3, 0.25);
+}
+
+.btn-outline-primary {
+    color: rgb(2, 31, 69);
+    border: 1.75px rgb(2, 31, 69) solid;
+}
+
+.btn-outline-primary:hover{
+    background:#074180;
+    border: none;
+}
+
+.btn-check:checked+.btn, .btn.active, .btn.show, :not(.btn-check)+.btn:active {
+    color:white;
+    background:#074180;
+    border:none;
+}
+
+a{
+    color: rgb(2, 31, 69);
+    text-decoration: none;
+}
+
+a:hover{
+    color: #074180;
+    text-decoration: underline;
+}

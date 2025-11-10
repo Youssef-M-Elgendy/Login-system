@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login</title>
+    <!-- ^ Font -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c&display=swap" rel="stylesheet">
+    <!-- ^ css links -->
+        <link rel="stylesheet" href="../css/all.min.css" />
+        <link rel="stylesheet" href="../css/bootstrap.min.css" />
+        <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body class="bodyColor ">
+    
+    <main class="mainColor m-auto mt-5 rounded-5 text-center" style="height: 500px;">
+        <h2 class="text-center my-4 display-6 fw-bolder">Smart Login System</h2>
+        <form action="" class=" mt-5 mb-3 d-flex flex-column justify-content-center align-items-center ">
+            <input id="userName" type="text" placeholder="Enter your name" class="form-control w-75">
+            <input id="userEmail" type="email" placeholder="Enter your email" class="form-control w-75 my-3">
+            <input id="userPassword" type="password" placeholder="Enter your password" class="form-control w-75">
+        </form>
+        <h3 class="d-none message fw-bold h6"></h3>
+        <button onclick="addUserData()" class="w-75 btn btn-outline-primary  my-2" type="button">Sing Up</button>
+        <div class="d-flex justify-content-center align-items-center my-2">
+            <h4 class="h6 m-0 pe-2 fw-normal">You have an account?</h4>
+            <a href="index.html" class="fw-bold h6 m-0">Signin</a>
+        </div>
+    </main>
+
+    <!-- ^ JS -->
+    <script src="../js/main.js"></script>
+</body>
